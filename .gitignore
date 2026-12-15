@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+input.txt
+.env
+.env.*
+*.pt
+*.pth
+.DS_Store
